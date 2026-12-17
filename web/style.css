@@ -1,0 +1,8 @@
+:root { font: 16px/1.5 system-ui, sans-serif; color: #eff4ff; background: #131a27; }
+body { margin: 0; }
+.route-entry { max-width: 27rem; padding: 1.5rem; margin: 0 auto; }
+.route-entry form, .route-entry label { display: grid; gap: .5rem; }
+.route-entry form { margin-block-end: 1rem; }
+.route-entry :is(input, button) { font: inherit; min-height: 2.75rem; }
+.route-entry a { color: #a7d4ff; }
+.route-entry pre { overflow: auto; }

@@ -1,0 +1,8 @@
+.quiz-material { width: min(100%, 72rem); text-align: center; }
+.quiz-material__topic { opacity: .78; font-size: clamp(1rem, 2vw, 1.4rem); }
+.quiz-material__prompt { font-size: clamp(1.8rem, 4vw, 3.4rem); line-height: 1.2; white-space: pre-wrap; overflow-wrap: anywhere; }
+.quiz-material__image { display: block; max-width: min(100%, 60rem); max-height: 55vh; object-fit: contain; margin: 1rem auto; }
+.quiz-material--zoom .quiz-material__image { max-height: 72vh; }
+.quiz-material__audio { width: min(100%, 36rem); }
+.quiz-material__page, .quiz-material__answer { font-size: clamp(1rem, 2vw, 1.5rem); }
+.quiz-material__answer { color: #b4f2c5; }
